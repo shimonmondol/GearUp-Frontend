@@ -215,12 +215,6 @@ export default function AdminProfilePage() {
                 </div>
               </div>
             </div>
-
-            <div className="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 flex items-center gap-2.5 text-xs text-amber-800 dark:text-amber-300 font-medium">
-              <Lock className="w-4 h-4 shrink-0 text-amber-600 dark:text-amber-400" />
-              <span>Two-Factor Authentication is currently enforced for SuperAdmin level accounts.</span>
-            </div>
-
             <div className="pt-2 flex justify-end">
               <button
                 type="submit"
